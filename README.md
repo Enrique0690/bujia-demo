@@ -23,3 +23,7 @@ Una app para talleres mecánicos: cada carro del día, con su estado, en un solo
 Next.js (App Router) y TypeScript, Supabase (PostgreSQL con reglas de acceso por fila y autenticación) y Vercel. Cada visitante de la demo tiene su propia «sala» aislada por esas reglas, con un tope de 200 salas activas y un reinicio diario programado. Pruebas unitarias, de base de datos y de navegador (Playwright).
 
 El código de la aplicación es privado. Los datos, nombres y placas de la demo son inventados.
+
+## Licencia
+
+Copyright (c) 2026 Enrique0690. Todos los derechos reservados: el código, el diseño y las capturas no se pueden copiar, modificar, distribuir ni usar sin permiso escrito del autor. Ver [LICENSE](LICENSE).
